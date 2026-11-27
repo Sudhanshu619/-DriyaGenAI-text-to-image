@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Model weights (downloaded from Hugging Face at runtime; too large for git)
+models/
+*.safetensors
+*.bin
+*.ckpt
+
+# Generated images and local test output
+outputs/
+generated_test.png
+
+# Training data (add your own images locally)
+training/raw_images/
+training/dataset/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
