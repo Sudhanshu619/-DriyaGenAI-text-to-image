@@ -43,7 +43,7 @@ def main():
     ap.add_argument("--style-scale", type=float, default=0.8)
     ap.add_argument("--trigger", default="drushyagen style",
                     help="trigger phrase used when the style LoRA was trained")
-    ap.add_argument("--repo-id", default="your-username/drushyagen-fast-v1",
+    ap.add_argument("--repo-id", default="Sudhanshu619/DriyaGenAI-text-to-image",
                     help="final Hub name, only used in the model card text")
     ap.add_argument("--out", default=str(HERE.parent / "models" / "drushyagen-fast-v1"))
     ap.add_argument("--no-samples", action="store_true")
@@ -151,7 +151,7 @@ in **4–8 steps**, so it is usable even on a CPU.
 It is [{args.base}](https://huggingface.co/{args.base}) with the
 [LCM-LoRA](https://huggingface.co/{LCM_LORA}) fused in{' and the DrushyaGen style LoRA (scale ' + str(args.style_scale) + ')' if styled else ''},
 and the LCM scheduler set as default. Made for the
-[DrushyaGen AI app](https://github.com/shreeyyaa/Text_to_image).
+[DrushyaGen AI app](https://github.com/Sudhanshu619/-DriyaGenAI-text-to-image).
 
 ## Samples
 | Image | Prompt |
