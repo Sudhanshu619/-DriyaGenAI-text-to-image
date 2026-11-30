@@ -8,7 +8,7 @@ base_model:
 - Lykon/dreamshaper-8
 - latent-consistency/lcm-lora-sdv1-5
 base_model_relation: merge
-thumbnail: https://huggingface.co/SDLC-Corp/DrushyaGen-Fast-v1/resolve/main/samples/sample_2.png
+thumbnail: https://huggingface.co/SDLC-Corp/DriyaGenAI-text-to-image/resolve/main/samples/sample_2.png
 tags:
 - text-to-image
 - image-generation
@@ -83,7 +83,7 @@ device = "cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is
 dtype = torch.float16 if device == "cuda" else torch.float32
 
 pipe = StableDiffusionPipeline.from_pretrained(
-    "SDLC-Corp/DrushyaGen-Fast-v1", torch_dtype=dtype
+    "SDLC-Corp/DriyaGenAI-text-to-image", torch_dtype=dtype
 ).to(device)
 
 image = pipe(
@@ -187,6 +187,6 @@ It is designed for fast, low-cost image generation in marketing and content work
   title  = {DrushyaGen Fast v1: a 4-step text-to-image model},
   author = {SDLC Corp},
   year   = {2026},
-  url    = {https://huggingface.co/SDLC-Corp/DrushyaGen-Fast-v1}
+  url    = {https://huggingface.co/SDLC-Corp/DriyaGenAI-text-to-image}
 }
 ```

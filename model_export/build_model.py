@@ -43,7 +43,7 @@ def main():
     ap.add_argument("--style-scale", type=float, default=0.8)
     ap.add_argument("--trigger", default="drushyagen style",
                     help="trigger phrase used when the style LoRA was trained")
-    ap.add_argument("--repo-id", default="SDLC-Corp/DrushyaGen-Fast-v1",
+    ap.add_argument("--repo-id", default="SDLC-Corp/DriyaGenAI-text-to-image",
                     help="final Hub name, only used in the model card text")
     ap.add_argument("--out", default=str(HERE.parent / "models" / "drushyagen-fast-v1"))
     ap.add_argument("--no-samples", action="store_true")

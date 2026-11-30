@@ -7,7 +7,7 @@
 Fast text-to-image generation with Stable Diffusion 1.5 and LCM: a 512×512 image in **4 steps**,
 running on an ordinary CPU. Includes a Gradio web app, a one-command model build, and Hugging Face publishing.
 
-[![Model on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Model-DrushyaGen%20Fast%20v1-yellow)](https://huggingface.co/SDLC-Corp/DrushyaGen-Fast-v1)
+[![Model on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Model-DrushyaGen%20Fast%20v1-yellow)](https://huggingface.co/SDLC-Corp/DriyaGenAI-text-to-image)
 [![License: OpenRAIL-M](https://img.shields.io/badge/license-CreativeML%20OpenRAIL--M-blue)](https://huggingface.co/spaces/CompVis/stable-diffusion-license)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Diffusers](https://img.shields.io/badge/%F0%9F%A7%A8%20diffusers-0.43-orange)
@@ -16,10 +16,10 @@ running on an ordinary CPU. Includes a Gradio web app, a one-command model build
 
 <table>
   <tr>
-    <td><img src="https://huggingface.co/SDLC-Corp/DrushyaGen-Fast-v1/resolve/main/samples/sample_1.png" width="200" alt="Palace on a lake at sunset"></td>
-    <td><img src="https://huggingface.co/SDLC-Corp/DrushyaGen-Fast-v1/resolve/main/samples/sample_2.png" width="200" alt="Golden retriever puppy in a garden"></td>
-    <td><img src="https://huggingface.co/SDLC-Corp/DrushyaGen-Fast-v1/resolve/main/samples/sample_3.png" width="200" alt="Neon cyberpunk city in the rain"></td>
-    <td><img src="https://huggingface.co/SDLC-Corp/DrushyaGen-Fast-v1/resolve/main/samples/sample_4.png" width="200" alt="Macaw parrot on a branch"></td>
+    <td><img src="https://huggingface.co/SDLC-Corp/DriyaGenAI-text-to-image/resolve/main/samples/sample_1.png" width="200" alt="Palace on a lake at sunset"></td>
+    <td><img src="https://huggingface.co/SDLC-Corp/DriyaGenAI-text-to-image/resolve/main/samples/sample_2.png" width="200" alt="Golden retriever puppy in a garden"></td>
+    <td><img src="https://huggingface.co/SDLC-Corp/DriyaGenAI-text-to-image/resolve/main/samples/sample_3.png" width="200" alt="Neon cyberpunk city in the rain"></td>
+    <td><img src="https://huggingface.co/SDLC-Corp/DriyaGenAI-text-to-image/resolve/main/samples/sample_4.png" width="200" alt="Macaw parrot on a branch"></td>
   </tr>
 </table>
 
@@ -44,7 +44,7 @@ running on an ordinary CPU. Includes a Gradio web app, a one-command model build
 
 | Part | What it does |
 |---|---|
-| **DrushyaGen Fast v1** | A ready-to-use model on [Hugging Face](https://huggingface.co/SDLC-Corp/DrushyaGen-Fast-v1): [DreamShaper 8](https://huggingface.co/Lykon/dreamshaper-8) with [LCM-LoRA](https://huggingface.co/latent-consistency/lcm-lora-sdv1-5) fused in. 4–8 steps per image, no extra setup. |
+| **DrushyaGen Fast v1** | A ready-to-use model on [Hugging Face](https://huggingface.co/SDLC-Corp/DriyaGenAI-text-to-image): [DreamShaper 8](https://huggingface.co/Lykon/dreamshaper-8) with [LCM-LoRA](https://huggingface.co/latent-consistency/lcm-lora-sdv1-5) fused in. 4–8 steps per image, no extra setup. |
 | **Web app** (`app_sd15.py`) | Gradio UI with scene styles, a Fast (LCM) mode, seed control, prompt auto-enhance and an inspiration gallery. |
 | **Model export** (`model_export/`) | Builds the merged model, renders samples, writes the model card and uploads it to the Hub. |
 | **Training kit** (`training/`) | Prepares your images and trains a custom style LoRA on a free Colab or Kaggle GPU. |
@@ -68,7 +68,7 @@ device = "cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is
 dtype = torch.float16 if device == "cuda" else torch.float32
 
 pipe = StableDiffusionPipeline.from_pretrained(
-    "SDLC-Corp/DrushyaGen-Fast-v1", torch_dtype=dtype
+    "SDLC-Corp/DriyaGenAI-text-to-image", torch_dtype=dtype
 ).to(device)
 
 image = pipe("a lighthouse on a cliff at golden hour, oil painting",
