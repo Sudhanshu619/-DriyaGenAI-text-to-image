@@ -8,7 +8,7 @@ base_model:
 - Lykon/dreamshaper-8
 - latent-consistency/lcm-lora-sdv1-5
 base_model_relation: merge
-thumbnail: samples/sample_2.png
+thumbnail: https://huggingface.co/Sudhanshu619/DriyaGenAI-text-to-image/resolve/main/samples/sample_2.png
 tags:
 - text-to-image
 - image-generation
@@ -24,8 +24,6 @@ tags:
 - dreamshaper
 - photorealistic
 - art
-- diffusers
-- safetensors
 widget:
 - text: a majestic palace on a lake at sunset, cinematic lighting, highly detailed
   output:
@@ -130,7 +128,7 @@ images = pipe(["a red vintage car on a mountain road", "a cozy cabin in snowy wo
 
 ## Why DrushyaGen Fast v1?
 
-- **Fast:** 4 steps instead of 25–50, roughly 6–10× fewer UNet passes than standard SD 1.5.
+- **Fast:** 4 steps instead of 25–50, roughly 6–12× fewer UNet passes than standard SD 1.5.
 - **Simple:** one `from_pretrained` call. The LCM-LoRA is pre-merged and the scheduler is pre-set.
 - **Low hardware needs:** SD 1.5 architecture, fp16 weights. In our test, a 4-step image took
   about 2 minutes on a laptop CPU with no GPU.
@@ -173,8 +171,7 @@ follow the license's use restrictions and pass them on to anyone you share the m
 ## About
 
 DrushyaGen Fast v1 was developed at [SDLC Corp](https://sdlccorp.com/), an AI engineering company.
-It is designed for fast, low-cost image generation in marketing and content workflows, such as
-SDLC Corp's [generative AI content and media production](https://sdlccorp.com/generative-ai-development-services/) services.
+It is designed for fast, low-cost image generation in marketing and content workflows.
 
 ## Credits
 
