@@ -170,6 +170,12 @@ The build script is open source: [GitHub, DrushyaGen AI](https://github.com/Sudh
 Stable Diffusion 1.5 and DreamShaper 8. You may use the model and its outputs commercially, but you must
 follow the license's use restrictions and pass them on to anyone you share the model with.
 
+## About
+
+DrushyaGen Fast v1 was developed at [SDLC Corp](https://sdlccorp.com/), an AI engineering company.
+It is designed for fast, low-cost image generation in marketing and content workflows, such as
+SDLC Corp's [generative AI content and media production](https://sdlccorp.com/generative-ai-development-services/) services.
+
 ## Credits
 
 - [Stable Diffusion 1.5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) by CompVis, Stability AI and Runway
@@ -182,7 +188,7 @@ follow the license's use restrictions and pass them on to anyone you share the m
 ```bibtex
 @misc{drushyagen-fast-v1,
   title  = {DrushyaGen Fast v1: a 4-step text-to-image model},
-  author = {Sudhanshu},
+  author = {SDLC Corp},
   year   = {2026},
   url    = {https://huggingface.co/Sudhanshu619/DriyaGenAI-text-to-image}
 }
