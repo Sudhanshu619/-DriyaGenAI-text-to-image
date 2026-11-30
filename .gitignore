@@ -24,3 +24,6 @@ training/dataset/
 .DS_Store
 Thumbs.db
 .env
+
+# Build logs
+build.log
